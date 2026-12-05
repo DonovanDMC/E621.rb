@@ -5,7 +5,7 @@ source("https://rubygems.org")
 gemspec
 
 gem("irb")
-gem("minitest", "~> 5.25")
+gem("minitest", "~> 6.1")
 gem("rake", "~> 13.0")
 gem("rbs", require: false, group: :development)
 gem("rubocop", "~> 1.21")
