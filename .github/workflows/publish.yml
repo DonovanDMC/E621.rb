@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: [generate, rubocop, sorbet, test, zeitwerk]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: .ruby-version
