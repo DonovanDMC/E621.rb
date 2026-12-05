@@ -1,0 +1,21 @@
+name: Generate
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+  workflow_call:
+
+# rbi/e621/attributes.rbi has to match the e621_openapi version in Gemfile.lock
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: .ruby-version
+          bundler-cache: true
+      - run: bundle exec rake generate
+      - run: git diff --exit-code rbi/

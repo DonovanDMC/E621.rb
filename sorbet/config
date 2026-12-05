@@ -1,0 +1,7 @@
+--dir
+.
+--ignore=tmp/
+--ignore=vendor/
+--parser=prism
+--ignore=scripts/
+--ignore=test/
